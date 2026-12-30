@@ -8,7 +8,7 @@ A free, mobile-friendly single-page guide for visa applicants in Pakistan:
 - **How booking normally works** — application first where required, your own account on the official portal, correct category, exact passport details, and in-person submission.
 - **Anti-scam checks** — no buying slots from touts, never share your password or OTP, and note that Spain's centre in Pakistan, long searched as "BLS", now operates as Intiana at thespainvisa.com.
 - **Visa readiness / rejection risk score calculator** — a 0–100 preparation score covering job/business stability, income vs trip cost, 6-month bank statement, travel history, previous refusals, family ties in Pakistan, itinerary, document completeness and sponsor proof, with improvement tips.
-- **WhatsApp guidance** — SA Travel & Visa Consultancy (SA Global Enterprises) on [0321 8084550](https://wa.me/923218084550).
+- **WhatsApp guidance** — SA Travel & Visa Consultancy (SA Travel & Visa Consultancy Enterprises) on [0321 8084550](https://wa.me/923218084550).
 
 ## Honest by design
 
